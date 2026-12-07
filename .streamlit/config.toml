@@ -1,0 +1,14 @@
+[server]
+# Aligné sur la limite du backend (max_upload_mb = 20).
+maxUploadSize = 20
+
+[browser]
+# Pas de collecte de statistiques d'usage.
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1F5FBF"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FB"
+textColor = "#1B2430"

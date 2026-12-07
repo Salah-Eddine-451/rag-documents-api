@@ -1,0 +1,41 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local backups
+backup_stage3/
+*.stage4
+freeze_before.txt
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_ed25519
+id_ed25519.pub
+
+# Local data and vector database
+data/
+chroma_db/
+vector_db/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
